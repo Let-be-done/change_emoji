@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .emoji{
+            background-color: powderblue;
+            height: 100px;
+            width: 100px;
+            border: 2px solid cyan;
+            font-size: 54px;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+        button{
+            border-radius: 24px;
+            border: 1px cyan solid;
+            background-color: powderblue;
+            margin-top: 15px;
+        }
+        .sample{
+            justify-content: center;
+            display: flex;
+            align-items: center;
+            margin-top: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div class="sample">
+    <div class="emoji" id="change">🦚</div>
+    <button onclick="hrt()">Call heart</button>
+    <button onclick="pck()">call Peacock</button>
+    <script>
+        function hrt(){
+            document.getElementById("change").innerHTML="💗";
+        }
+        function pck(){
+            document.getElementById("change").innerHTML="🦚";
+        }
+    </script>
+    </div>
+</body>
+</html>
